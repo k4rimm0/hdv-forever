@@ -239,3 +239,6 @@ button.cpy{background:none;border:1px solid var(--line);border-radius:5px;paddin
 .gwrap.gmine{grid-template-columns:360px minmax(0,1fr)}@media(max-width:900px){.gwrap.gmine{grid-template-columns:1fr}}
 .gtabs{display:flex;gap:6px;margin:0 0 12px}.gtab{padding:9px 16px;border:1px solid var(--line);border-radius:10px;background:#140e09;color:var(--muted);font-weight:600;text-decoration:none}.gtab.on{color:#f3d38a;border-color:#c9a14a;background:#2a1d10}.gtab:hover{color:#f3d38a}
 input:not([type])::placeholder,textarea::placeholder{color:#7d6c55}input:focus,textarea:focus,select:focus{outline:none;border-color:#c9a14a}#mpaste{resize:vertical;font:13px Inter,sans-serif}
+
+.bopb{display:inline-block;font-size:11px;padding:0 5px;margin-left:4px;border-radius:4px;background:#3a2a10;color:#ffcf70;border:1px solid #6b4a14;white-space:nowrap;cursor:help}
+.bopbox{border-left:3px solid #ffcf70;background:#2a2010}
